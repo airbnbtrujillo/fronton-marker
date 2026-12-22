@@ -1,0 +1,432 @@
+{
+  "version": 2,
+  "source": "https://raw.githubusercontent.com/airbnbtrujillo/fronton-marker/main/videos/gx014264-proxy.mp4",
+  "direct_source": "https://raw.githubusercontent.com/airbnbtrujillo/fronton-marker/main/videos/gx014264-proxy.mp4",
+  "duration": 711.252208,
+  "marks": [
+    {
+      "type": "serve",
+      "time": 13.0,
+      "score": 0.78736,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "serve",
+      "time": 23.0,
+      "score": 0.59207,
+      "suggested": true,
+      "label": "Saque",
+      "review_reason": "possible_repeat_or_missing_end"
+    },
+    {
+      "type": "serve",
+      "time": 46.0,
+      "score": 0.53131,
+      "suggested": true,
+      "label": "Saque",
+      "review_reason": "possible_repeat_or_missing_end"
+    },
+    {
+      "type": "end",
+      "time": 57.5,
+      "score": 0.88258,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "end",
+      "time": 70.0,
+      "score": 0.65906,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 79.5,
+      "score": 0.7299,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 99.5,
+      "score": 0.87172,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 117.0,
+      "score": 0.89212,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 142.0,
+      "score": 0.81396,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "serve",
+      "time": 150.5,
+      "score": 0.74488,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "serve",
+      "time": 156.5,
+      "score": 0.82387,
+      "suggested": true,
+      "label": "Saque",
+      "review_reason": "possible_repeat_or_missing_end"
+    },
+    {
+      "type": "end",
+      "time": 164.5,
+      "score": 0.78055,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "serve",
+      "time": 178.5,
+      "score": 0.77813,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 189.5,
+      "score": 0.89109,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "serve",
+      "time": 219.5,
+      "score": 0.78347,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 234.0,
+      "score": 0.69264,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "end",
+      "time": 245.0,
+      "score": 0.77163,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 250.5,
+      "score": 0.65443,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "serve",
+      "time": 287.5,
+      "score": 0.75063,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "serve",
+      "time": 297.0,
+      "score": 0.8077,
+      "suggested": true,
+      "label": "Saque",
+      "review_reason": "possible_repeat_or_missing_end"
+    },
+    {
+      "type": "end",
+      "time": 317.0,
+      "score": 0.82733,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "end",
+      "time": 359.5,
+      "score": 0.65599,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 411.0,
+      "score": 0.79263,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 440.0,
+      "score": 0.73767,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "serve",
+      "time": 469.0,
+      "score": 0.72306,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 479.0,
+      "score": 0.86295,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "serve",
+      "time": 490.0,
+      "score": 0.60413,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 511.0,
+      "score": 0.68239,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "serve",
+      "time": 540.5,
+      "score": 0.91123,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 549.0,
+      "score": 0.8572,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "serve",
+      "time": 568.0,
+      "score": 0.65091,
+      "suggested": true,
+      "label": "Saque"
+    },
+    {
+      "type": "end",
+      "time": 576.0,
+      "score": 0.67297,
+      "suggested": true,
+      "label": "Final"
+    },
+    {
+      "type": "end",
+      "time": 580.0,
+      "score": 0.69709,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 619.0,
+      "score": 0.81405,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 659.0,
+      "score": 0.79041,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    },
+    {
+      "type": "end",
+      "time": 675.5,
+      "score": 0.81946,
+      "suggested": true,
+      "label": "Final",
+      "review_reason": "missing_serve_or_false_end"
+    }
+  ],
+  "scenes": [
+    {
+      "start": 46.0,
+      "end": 57.5,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 156.5,
+      "end": 164.5,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 178.5,
+      "end": 189.5,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 219.5,
+      "end": 234.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 297.0,
+      "end": 317.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 469.0,
+      "end": 479.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 490.0,
+      "end": 511.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 540.5,
+      "end": 549.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    },
+    {
+      "start": 568.0,
+      "end": 576.0,
+      "source": "supervised-local-candidate",
+      "tags": []
+    }
+  ],
+  "highlights": [],
+  "review_mode": "supervised-local",
+  "learning": {
+    "run_id": "20260907T230951000150Z",
+    "version": "temporal-av-3",
+    "features": "e034c496bd00667e92d9",
+    "serve_mix": {
+      "model": "claudia-1",
+      "weight": 0.35,
+      "threshold": 0.525,
+      "audio_used": true
+    },
+    "audio_used": true,
+    "human_review_required": true,
+    "source_was_in_training": false
+  },
+  "boundary_issues": [
+    {
+      "kind": "serve_without_end",
+      "time": 13.0
+    },
+    {
+      "kind": "serve_without_end",
+      "time": 23.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 70.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 79.5
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 99.5
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 117.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 142.0
+    },
+    {
+      "kind": "serve_without_end",
+      "time": 150.5
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 245.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 250.5
+    },
+    {
+      "kind": "serve_without_end",
+      "time": 287.5
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 359.5
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 411.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 440.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 580.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 619.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 659.0
+    },
+    {
+      "kind": "end_without_serve",
+      "time": 675.5
+    }
+  ],
+  "normal_model_counts": {
+    "serve": 13,
+    "end": 23
+  },
+  "dense_counts": {
+    "serve": 13,
+    "end": 23
+  }
+}
