@@ -336,7 +336,7 @@
   "learning": {
     "run_id": "20260907T230951000150Z",
     "version": "temporal-av-3",
-    "features": "c06c4fbe217c7b38f93f",
+    "features": "e034c496bd00667e92d9",
     "serve_mix": {
       "model": "claudia-1",
       "weight": 0.35,
